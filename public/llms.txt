@@ -1,0 +1,35 @@
+# BruģēšanasCena.lv
+
+> Neatkarīgs bruģēšanas darbu cenu kalkulators un bezmaksas tāmes pieprasījumu portāls Latvijā (2026. gada tirgus cenas bez PVN).
+> Independent paving cost calculator and free contractor quote portal for Latvia (2026 market prices, excl. VAT).
+
+## Galvenie pakalpojumi un 2026. gada tirgus cenas (bez PVN)
+- **Pilna bruģēšana “līdz atslēgai” (materiāli + pamatne + ieklāšana):** 55–85 €/m²
+- **Tikai bruģēšanas darbs (bez materiāliem):** 25–40 €/m² (ieklāšana uz gatavas pamatnes: 18–28 €/m²)
+- **Materiāli:** betona bruģis (bāze, ~13–20 €/m²), klinkera/dekoratīvais bruģis (+15–25 €/m²), granīta bruģis (+35–55 €/m²), eko režģis (+5 €/m²)
+- **Apmales:** ietves apmales 14–22 €/m, ceļa apmales 22–34 €/m
+- **Papilddarbi:** lietus ūdens novade (350–900 €), sarežģīta/mitra grunts (+6–12 €/m²), vecā seguma demontāža (6–14 €/m²)
+
+## Reģioni / Regions covered
+Mārupe, Jūrmala, Liepāja, Jelgava, Rīga, Pierīga un visa Latvija.
+
+## Galvenās lapas / Key Pages
+- Sākums: https://brugesanascena.lv/
+- Bruģēšanas kalkulators: https://brugesanascena.lv/kalkulators/
+- Bruģēšanas cenas 2026: https://brugesanascena.lv/cenas/
+- Bruģēšanas darbu izcenojumi: https://brugesanascena.lv/brugesanas-darbu-izcenojumi/
+- Bruģa veidi: https://brugesanascena.lv/bruga-veidi/
+- Pamata sagatavošana: https://brugesanascena.lv/pamata-sagatavosana/
+- Biežāk uzdotie jautājumi: https://brugesanascena.lv/buj/
+- Tāmes pieprasījums: https://brugesanascena.lv/kontakti/
+
+## Reģionālās lapas / Regional Pages
+- Mārupe: https://brugesanascena.lv/marupe/
+- Jūrmala: https://brugesanascena.lv/jurmala/
+- Liepāja: https://brugesanascena.lv/liepaja/
+- Jelgava: https://brugesanascena.lv/jelgava/
+- Pierīga: https://brugesanascena.lv/pieriga/
+- Rīga: https://brugesanascena.lv/riga/
+
+## Operators / Operator
+Žanis Peiners — neatkarīgs cenu kalkulatora un bruģētāju tāmes pieprasījumu portāls Latvijā.
