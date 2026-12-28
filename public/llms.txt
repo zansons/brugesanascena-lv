@@ -11,7 +11,7 @@
 - **Papilddarbi:** lietus ūdens novade (350–900 €), sarežģīta/mitra grunts (+6–12 €/m²), vecā seguma demontāža (6–14 €/m²)
 
 ## Reģioni / Regions covered
-Mārupe, Jūrmala, Liepāja, Jelgava, Rīga, Pierīga un visa Latvija.
+Mārupe, Jūrmala, Liepāja, Jelgava, Rīga, Pierīga, Ādaži, Ķekava, Salaspils, Ogre, Sigulda, Valmiera, Cēsis un visa Latvija.
 
 ## Galvenās lapas / Key Pages
 - Sākums: https://brugesanascena.lv/
@@ -30,6 +30,18 @@ Mārupe, Jūrmala, Liepāja, Jelgava, Rīga, Pierīga un visa Latvija.
 - Jelgava: https://brugesanascena.lv/jelgava/
 - Pierīga: https://brugesanascena.lv/pieriga/
 - Rīga: https://brugesanascena.lv/riga/
+- Ādaži: https://brugesanascena.lv/adazi/
+- Ķekava: https://brugesanascena.lv/kekava/
+- Salaspils: https://brugesanascena.lv/salaspils/
+- Ogre: https://brugesanascena.lv/ogre/
+- Sigulda: https://brugesanascena.lv/sigulda/
+- Valmiera: https://brugesanascena.lv/valmiera/
+- Cēsis: https://brugesanascena.lv/cesis/
+
+## Salīdzinājumi un cenu ceļveži
+- Bruģa ieklāšanas darba cena: https://brugesanascena.lv/bruga-ieklasanas-darba-cena/
+- Apmaļu uzstādīšanas cena: https://brugesanascena.lv/apmalu-uzstadisanas-cena/
+- Vecā bruģa demontāža un atjaunošana: https://brugesanascena.lv/veca-bruga-demontaza-un-atjaunosana/
 
 ## Operators / Operator
 Žanis Peiners — neatkarīgs cenu kalkulatora un bruģētāju tāmes pieprasījumu portāls Latvijā.

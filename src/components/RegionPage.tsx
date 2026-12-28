@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { Calculator } from "@/components/Calculator";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
@@ -13,6 +14,7 @@ export function RegionPage({
   lead,
   sections,
   faq,
+  extra,
 }: {
   path: string;
   name: string;
@@ -20,6 +22,7 @@ export function RegionPage({
   lead: string;
   sections: { title: string; body: string[] }[];
   faq: FaqItem[];
+  extra?: ReactNode;
 }) {
   return (
     <>
@@ -63,6 +66,7 @@ export function RegionPage({
             Vietējie grunts un ūdens apstākļi var pacelt tāmi, tāpēc kalkulatorā atzīmējiet sarežģītu grunti vai lietus
             ūdens novadi, ja tie attiecas uz jūsu objektu.
           </p>
+          {extra}
         </div>
       </section>
       <section className="section section-alt">

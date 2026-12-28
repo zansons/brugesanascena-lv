@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { OPERATOR_NOTICE, REGIONS, SITE_NAME, phoneConfig } from "@/lib/site";
+import { GUIDE_LINKS, TOWN_LINKS } from "@/lib/links";
 
 export function Footer() {
   const phone = phoneConfig();
@@ -30,6 +31,11 @@ export function Footer() {
                 <Link href={region.href}>{region.name}</Link>
               </li>
             ))}
+            {TOWN_LINKS.map((town) => (
+              <li key={town.href}>
+                <Link href={town.href}>{town.name}</Link>
+              </li>
+            ))}
           </ul>
           <ul className="footer-links" style={{ marginTop: 16 }}>
             <li>
@@ -38,6 +44,11 @@ export function Footer() {
             <li>
               <Link href="/brugesanas-darbu-izcenojumi">Darbu izcenojumi</Link>
             </li>
+            {GUIDE_LINKS.map((guide) => (
+              <li key={guide.href}>
+                <Link href={guide.href}>{guide.title}</Link>
+              </li>
+            ))}
             <li>
               <Link href="/buj">BUJ</Link>
             </li>

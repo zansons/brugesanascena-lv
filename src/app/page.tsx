@@ -9,6 +9,7 @@ import { StickyCta } from "@/components/StickyCta";
 import { HOME_FAQ } from "@/lib/faq";
 import { faqJsonLd, pageMetadata, serviceJsonLd, webAppJsonLd } from "@/lib/seo";
 import { REGIONS, SITE_TAGLINE } from "@/lib/site";
+import { GUIDE_LINKS, TOWN_LINKS } from "@/lib/links";
 
 export const metadata = pageMetadata({
   title: "Bruģēšanas cenas un kalkulators Latvijā | BruģēšanasCena.lv",
@@ -111,6 +112,29 @@ export default function HomePage() {
               <Link key={region.href} href={region.href} className="card" style={{ textDecoration: "none", color: "inherit" }}>
                 <h3>{region.title}</h3>
                 <p className="note">{region.blurb}</p>
+              </Link>
+            ))}
+          </div>
+          <h3 style={{ marginTop: 28, marginBottom: 14 }}>Bruģēšana citās pilsētās un novados</h3>
+          <div className="region-grid">
+            {TOWN_LINKS.map((town) => (
+              <Link key={town.href} href={town.href} className="card" style={{ textDecoration: "none", color: "inherit" }}>
+                <h3>{town.title}</h3>
+                <p className="note">{town.blurb}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap">
+          <h2>Cenu salīdzinājumi un ceļveži</h2>
+          <div className="grid-3" style={{ marginTop: 18 }}>
+            {GUIDE_LINKS.map((guide) => (
+              <Link key={guide.href} href={guide.href} className="card" style={{ textDecoration: "none", color: "inherit" }}>
+                <h3>{guide.title}</h3>
+                <p className="note">{guide.blurb}</p>
               </Link>
             ))}
           </div>

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { RegionPage } from "@/components/RegionPage";
 import { pageMetadata } from "@/lib/seo";
 
@@ -47,6 +48,20 @@ export default function PierigaPage() {
           a: "Šajā lapā aprakstīti tipiski Pierīgas objekti Ādažos, Ķekavā, Babītē, Salaspilī un Siguldā. Kalkulatorā izvēlieties reģionu Pierīga un pieprasiet tāmes.",
         },
       ]}
+      extra={
+        <>
+          <h2>Atsevišķas lapas Pierīgas un citu novadu pilsētām</h2>
+          <ul>
+            <li><Link href="/adazi">Bruģēšana Ādažos</Link></li>
+            <li><Link href="/kekava">Bruģēšana Ķekavā</Link></li>
+            <li><Link href="/salaspils">Bruģēšana Salaspilī</Link></li>
+            <li><Link href="/sigulda">Bruģēšana Siguldā</Link></li>
+            <li><Link href="/ogre">Bruģēšana Ogrē</Link></li>
+            <li><Link href="/valmiera">Bruģēšana Valmierā</Link></li>
+            <li><Link href="/cesis">Bruģēšana Cēsīs</Link></li>
+          </ul>
+        </>
+      }
     />
   );
 }
