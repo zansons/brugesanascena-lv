@@ -56,6 +56,20 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             description: SITE_TAGLINE,
           }}
         />
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": `${SITE_URL}/#organization`,
+            name: SITE_NAME,
+            url: `${SITE_URL}/`,
+            logo: `${SITE_URL}/favicon.svg`,
+            description:
+              "Neatkarīgs bruģēšanas cenu kalkulators un bezmaksas tāmes pieprasījumu portāls Latvijā. Portāls nav būvuzņēmums un neveic bruģēšanas darbus.",
+            areaServed: { "@type": "Country", name: "Latvija" },
+            founder: { "@type": "Person", name: "Žanis Peiners" },
+          }}
+        />
         <Header />
         <main id="saturs">{children}</main>
         <Footer />

@@ -38,7 +38,8 @@ export default function HomePage() {
             <p className="kicker">Latvija · 2026</p>
             <h1>Aprēķiniet cenu dažu minūšu laikā</h1>
             <p className="lead">
-              BruģēšanasCena.lv ir neatkarīgs bruģēšanas kalkulators un bezmaksas tāmes pieprasījums. Redziet
+              Cik maksā bruģēšana 2026. gadā? Pilna bruģēšana ar materiāliem un pamata sagatavošanu Latvijā aptuveni maksā
+              55–85 €/m² bez PVN. BruģēšanasCena.lv ir neatkarīgs bruģēšanas kalkulators un bezmaksas tāmes pieprasījums. Redziet
               aptuveno cenu uzreiz un saņemiet piedāvājumus no pārbaudītiem bruģētājiem Mārupē, Jūrmalā, Liepājā un
               visā Latvijā.
             </p>
